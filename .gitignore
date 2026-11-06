@@ -1,0 +1,44 @@
+# ==========================================
+# Robot Navigation Simulator - .gitignore
+# ==========================================
+
+# 1. PyCharm IDE
+.idea/
+
+# 2. Python virtual environments
+.venv/
+venv/
+
+# 3. Python cache and compiled files
+__pycache__/
+*.py[cod]
+
+# 4. pytest and test coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# 5. Code analysis tools
+.mypy_cache/
+.ruff_cache/
+
+# 6. Build and distribution files
+build/
+dist/
+*.egg-info/
+
+# 7. Local environment configuration
+.env
+.env.local
+
+# 8. Log files
+*.log
+
+# 9. Operating system files
+.DS_Store
+Thumbs.db
+
+# 10. Temporary simulation outputs
+# Uncomment if needed:
+# outputs/temp/
