@@ -90,7 +90,7 @@ class GridMap:
         """Check whether a position is inside the map"""
         self._validate_position(position)
 
-        x, y = position
+        x, y = position  # unpacking
 
         return 0 <= x < self._width and 0 <= y < self._height
 
