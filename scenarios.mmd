@@ -1,0 +1,15 @@
+classDiagram
+  class Scenario {
+    goal : tuple
+    height : int
+    name : str
+    obstacles : frozenset[Position]
+    scenario_id : str
+    start : tuple
+    width : int
+    create_grid() GridMap
+  }
+  class ScenarioRepository {
+    get(scenario_id: str) Scenario
+    list_all() tuple[Scenario, ...]
+  }
